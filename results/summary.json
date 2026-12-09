@@ -1,0 +1,76 @@
+{
+  "config": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "split": "non_iid",
+    "seed": 42,
+    "data_dir": "data",
+    "results_dir": "results"
+  },
+  "dataset": {
+    "name": "CDC Diabetes Health Indicators (UCI ID 891)",
+    "num_features": 21,
+    "train_samples": 202944,
+    "test_samples": 50736
+  },
+  "centralized": {
+    "accuracy": 0.7193708609271523,
+    "precision": 0.3058759815867858,
+    "recall": 0.798981468383081,
+    "f1": 0.44239053810605466,
+    "roc_auc": 0.8267631639825037
+  },
+  "federated_fedavg": {
+    "accuracy": 0.7149361400189215,
+    "precision": 0.30246847617012185,
+    "recall": 0.800820483802518,
+    "f1": 0.43909249563699826,
+    "roc_auc": 0.8257366853527457
+  },
+  "local_average": {
+    "accuracy": 0.7152554399243141,
+    "precision": 0.30182409852271275,
+    "recall": 0.7939736879332295,
+    "f1": 0.437322108403073,
+    "roc_auc": 0.8233605968689662
+  },
+  "local_per_hospital": {
+    "Metro General Hospital": {
+      "accuracy": 0.7104028697571744,
+      "precision": 0.29905113336847655,
+      "recall": 0.802518036497383,
+      "f1": 0.43573101885633087,
+      "roc_auc": 0.8248102076874104
+    },
+    "Valley Community Clinic": {
+      "accuracy": 0.7032087669504888,
+      "precision": 0.2936192198398347,
+      "recall": 0.8039326637431037,
+      "f1": 0.43013926733272784,
+      "roc_auc": 0.819155921496601
+    },
+    "Lakeside Medical Center": {
+      "accuracy": 0.7199227373068433,
+      "precision": 0.3055600936666122,
+      "recall": 0.7937473475739143,
+      "f1": 0.4412551116703366,
+      "roc_auc": 0.8255810316495171
+    },
+    "Northside Health Network": {
+      "accuracy": 0.7221499526963103,
+      "precision": 0.30508098513423565,
+      "recall": 0.778044985146414,
+      "f1": 0.4382993983344623,
+      "roc_auc": 0.8224993248149083
+    },
+    "Summit Regional Hospital": {
+      "accuracy": 0.7205928729107537,
+      "precision": 0.3058090606044046,
+      "recall": 0.7916254067053331,
+      "f1": 0.44118574582150744,
+      "roc_auc": 0.8247564986963947
+    }
+  }
+}
